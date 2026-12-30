@@ -23,7 +23,7 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: 2834ec6639549dd6796205c8f011dedcd587288b # v2.4.0
+    rev: 43728187883193f21b390f1d150b9e4c032f167a # v2.5.0
     hooks:
       - id: mypy
         additional_dependencies:
